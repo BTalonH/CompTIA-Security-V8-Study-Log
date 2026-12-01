@@ -235,34 +235,53 @@
 - Ransomware
 - Trojan
 - Worm
+  - Self Replicating
 - Spyware
 - Adware
 - Virus
+  - "Digital cold" require human action to spread
 - Rootkit
+  - Hidden Malware for root perms
 - Keylogger
 - Logic bomb
+  - An attack hidden until a specific criteria such as a set date
 - Fileless malware
+  - Malware in ram
 ### Physical attacks
 - Tailgating
 - Shoulder surfing
 - Skimming
+  - EX: fake card reader on real card reader
 - Forced entry
 ### Network attacks
 - Distributed denial of service (DDoS)
+  - Digital Traffic jam
 - Protocol downgrade
+  - Forcing a system to downgrade to a weaker lock
 - Rogue
+  - Evil Twin sister
 - Sniffing
+  - spyware sorta
 - Spoofing
+  - fake info like caller ID
 - On-path
+  - man in the middle attack
 - Domain Name System (DNS) attacks
 - Cache poisoning
+  - Corrupting stored DNS or ARP lookup tables with fake entries
 ### Social engineering attacks
 - Smishing
+  - sms (scam text)
 - Vishing
+  - voice (scam call)
 - Phishing
+  - sending 10k scam emails hoping a couple people click it
 - Whaling
+  - targeting a big fish like a ceo
 - Spear phishing
+  - Hunting for someone specific
 - Quishing
+  - QR code
 - Impersonation
 - Deepfake
 ### Indicators of compromise
@@ -270,21 +289,30 @@
 - Internet Protocol (IP) address
 - Domain
 - Malicious processes
+  - unauthorized programs running in a computer's background
 - File system artifacts
+  - hackers footprints 
 - Timestamp
 - Log manipulation
 - Excessive resource consumption
 - Plaintext strings
 - Account lockout
 - Impossible travel
+  - logging in from 2 places in the world. TELEPORTATION
 - Concurrent sessions
+  - Being in two places at once
 ### Application attacks
 - Injection
+  - Code in input fields
 - Buffer overflow
+  - sending more data than ram can handle hoping some sticks in storage
 - Replay
+  - capturing data to send later... like a login token
 - Privilege escalation
+  - Promoting yourself
 - Forgery
 - Directory traversal
+- `../`
 ### Credential attacks
 - Password spraying
 - Brute force
