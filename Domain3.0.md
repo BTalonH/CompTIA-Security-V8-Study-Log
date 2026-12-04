@@ -4,19 +4,30 @@
 ### Architecture and infrastructure concepts
   - Cloud
     - Serverless
+      - Renting the function, not the machine
     - Multicloud
+      - AWS and Google Cloud) at the same time.
     - Deployment models
       - Hybrid
+        - keeping super-secret customer databases on your own office servers while running your public website in the cloud.
       - Private
       - Public
       - Community
+        - A gated neighborhood. Several hospitals or government agencies sharing one specialized cloud built specifically for their strict rules.
     - Infrastructure as Code (IaC)
-  - OT
+      - Managing servers using machine-readable configuration files instead of manual clicking.
+  - OT (Operational Technology):
+    - Computers running physical machines.
   - On-premises infrastructure
+    - its just Private
   - Air-gapped network
+    - its just no outside network
   - Microservices
+    - Breaking one massive software application into dozens of tiny, independent services that talk to each other over APIs.
   - Logical segmentation
+    - its just digital walls
   - Physical segmentation
+    - its just physical walls
 ### Technical considerations
   - Availability
   - Resilience
