@@ -315,9 +315,12 @@
 - `../`
 ### Credential attacks
 - Password spraying
+  - Trying one or two common passwords (like Fall2026!) across thousands of different accounts
 - Brute force
 - User enumeration
+  - Probing a login page or error message to discover which usernames or emails actually exist.
 - Replay
+  - pasting session cookies to skip login
 - Multifactor authentication (MFA) bypass
 
 ## 2.6 Summarize threats and vulnerabilities associated with artificial intelligence (AI) usage.
@@ -326,11 +329,15 @@
 - Jailbreaking
 - Model manipulation
 - Evasion
+  - Optical illusions for AI. Changing a few pixels on a stop sign so a self-driving car's AI reads it as a 65 MPH speed limit sign.
 - Poisoning
+  - Teaching wrong answers
 ### System, Interface & Execution Risks
 - Code execution
 - Session hijacking
+  - Peeking at someone's chat tab
 - Data loss
+  - Oversharing with the bot
 ### Model Reliability & Output Flaws
 - Hallucinations
 - Bias
