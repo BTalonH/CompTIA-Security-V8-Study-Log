@@ -97,47 +97,80 @@
 ## 3.3 Summarize concepts and strategies used to protect data.
 ### Data types
   - Structured
+    - like SQL databases or Excel spreadsheets.
   - Unstructured
+    - A messy junk drawer
 ### Data states
   - Data at rest
+    - Inactive data stored physically on hard drives
   - Data in use
+    - Active data currently loaded into a computer
   - Data in transit
 ### Data classifications
   - Sensitive
+    - personal 
   - Secret
+    - gov/military secrets
   - Critical
+    - company information, if lost would halt the company dead
   - Confidential
+    - company sensitives like salaries
   - Public
   - Top secret
+    - gov
   - Restricted
+    - need to know
 ### Methods used to secure data
   - Masking
+    - masking tape over the digits: XXXX-XXXX-1234
   - Hashing
+    - A one way blender algorithm. you can check if 2 hashes match
   - Filtering
+    -  Blocking or stripping out unauthorized data, keywords, or file types before they leave or enter a network.
   - Tokenization
+    - Swapping sensitive data (like a credit card number) with a random, meaningless placeholder token while storing the real data in a secure vault.
   - Encryption
+    - A locked safe. Nobody can read the message unless they hold the exact decryption key.
   - Data transpose
+    -  Shuffling or rearranging the order of characters or rows in a dataset to hide original patterns without destroying structure.
   - Deidentification
+    - Stripping away personal identifiers (names, addresses, SSNs) from a dataset so records cannot be traced back to real people.
   - Obfuscation
+    -  Writing in riddles
 ### Data protection roles
   - Data owner
+    - owner ; takes legal responsibility
   - Data custodian
+    - IT STAFF 
   - Data steward
+    - QA Staff
   - Data operator
+    - Daily Worker
   - Data controller
+    -  decides why and how personal user data is collected and used 
   - Data subprocessor
+    - subcontractor
 ### Data handling
   - Endpoints
+    - User devices like laptops, phones, and workstations where data is created, downloaded, or accessed.
   - Marking and labeling
   - Geofencing
+    - block or allow data access based on physical location.
   - Data location
+    - physical location
   - Data placement
+    - Strategically choosing where to store data based on performance, cost, security, and legal rules.
 ### Data management life cycle
   - Creation
+    - Generating, collecting, or importing new data and assigning its initial security classification.
   - Management
+    -  Storing, organizing, backing up, and controlling user permissions for active data.
   - Distribution
+    - haring, sending, or transferring data safely to authorized coworkers, partners, or customers.
   - Retention
+    - Holding onto receipts | legal amount of time before they can be deleted
   - Disposal
+    - wiping, shredding, or degaussing
 ### Data compliance
   - Standards
   - Health data
