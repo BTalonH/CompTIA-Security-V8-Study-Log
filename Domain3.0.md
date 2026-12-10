@@ -174,48 +174,78 @@
 ### Data compliance
   - Standards
   - Health data
+    - Doctor-patient secrets. HIPAA LAWS
   - Personal information
+    - names, SSNs, addresses, and biometrics regulated by laws like GDPR.
   - Financial
+    - governed by rules like PCI DSS and SOX.
   - Child/minor data
+    - COPPA
   - Intellectual property
+    -  Patents, trade secrets, copyright
   - Legal data
+    -  Documents that cannot be deleted during an active investigation or lawsuit.
+
 
 ## 3.4 Explain the importance of resilience and recovery in security architecture.
 ### Site considerations
   - Hot
+    - Duplicate site ready to go
   - Cold
+    - Empty Building needs install
   - Warm
+    - The hardware is there but the data is not.
   - Environmental
 ### Platform diversity
   - Vendor platform
+    - Mixing brands. If one vendor pushes a broken update that crashes Windows machines, your Linux servers stay online.
   - Hardware
+    - Avoiding identical flaws
   - Virtualization
+    - Packing an entire server into a single file so you can instantly move it to healthy hardware if a physical server dies.
+
 ### Redundancy strategies and solutions
   - Load balancing
   - Clustering
   - Autoscaling
+    - Automatically adding or removing cloud servers in real time based on current traffic and CPU demand.
   - High availability
+    - Having redundancy
   - Multicloud systems
-  - Power
-    - Uninterruptible power supply (UPS)
-    - Redundant power supply (RPS)
-    - Power generator
-    - Surge protector
+    - apps and backups across two or more different cloud providers
+### Power Redundancy
+  - Uninterruptible power supply (UPS)
+    - backup power
+  - Redundant power supply (RPS)
+  - Power generator
+  - Surge protector
 ### Storage
+  - Using redundant drive setups like RAID (Redundant Array of Independent Disks) or SANs so a single dead hard drive never causes data loss.
 ### Backups
   - Retention
+    - Expiration dates
   - Immutability
+    - write-once, read-many (WORM)
   - Scope
   - Restoration testing
+    - Fire drills for backups
 ### Testing
   - Failover
+    - Pulling the main plug, test seamless move to backup server
   - Simulation
   - Parallel processing
+    - Letting the backup system process real transactions alongside the main system before fully cutting over.
 ### Disaster recovery
 ### Business continuity
+  - the broader organizational plan to keep essential business operations running during and after a major disruption.
 ### Capacity planning
+  -  Forecasting future storage, bandwidth, and compute needs so systems don't crash as the business grows.
 ### Recovery metrics
   - Recovery time objective (RTO)
+    - How long can we be down?
   - Recovery point objective (RPO)
+    - How much data can we lose? (how long between backups)
   - Mean time to repair (MTTR)
+    - The average time it takes technicians to fix a broken device or restore a failed service.
   - Mean time between failures (MTBF)
+    - The average amount of time a hardware component runs reliably before it breaks down.
