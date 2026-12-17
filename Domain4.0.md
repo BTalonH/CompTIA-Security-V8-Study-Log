@@ -2,15 +2,23 @@
 
 ## 4.1 Given a scenario, apply mitigating controls, techniques, and solutions to secure the environment.
 ### Segmentation
+  - Dividing a network into smaller, isolated zone
 ### Access controls
 ### Hardening
+  - Locking down a system by removing unnecessary software, closing unused ports, and changing default passwords.
 ### Sandboxing
+  - Running suspicious files or untrusted code inside a sealed, isolated virtual container away from your real operating system.
 ### Deception and disruption technology
   - Honeypot
+    - fake site to lure hackers a marked site
   - Honeynet
+    - network of honeypots
   - Honeyfile
+    -  a marked file
   - Honeytoken
+    -  like a marked bill
   - Canary account
+    - if the account ever has any activity its known immediately its a hacker.
 ### Monitoring/alerting
 ### Mobile device management (MDM)
 ### Application control
@@ -18,8 +26,11 @@
   - Block lists
 ### Intrusion detection/prevention systems
   - Network-based intrusion detection system (NIDS)/Network-based intrusion prevention system (NIPS)
+    - on network
   - Host-based intrusion detection system (HIDS)/Host-based Intrusion prevention system (HIPS)
+    - on device
   - Wireless intrusion prevention system (WIPS)
+    - Airwave radar. Hunting down fake Wi-Fi hotspots
 ### Firewalls
   - Rate-limiting requests
   - Web application firewall (WAF)
