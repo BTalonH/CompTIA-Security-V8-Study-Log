@@ -34,28 +34,47 @@
 ### Firewalls
   - Rate-limiting requests
   - Web application firewall (WAF)
+    - firewall for web forms and attacks, like sql injection
   - Rule-based
+    -  normal firewall
   - Unified threat management (UTM)
+    - combining a firewall, antivirus, intrusion prevention, and content filtering into one box
   - Layer 4/Layer 7
+    - Layer 4 firewalls filter basic network ports and IP addresses;
+    - Layer 7 (Next-Gen) firewalls inspect the actual application data inside the traffic.
 ### Content filter
   - Data loss prevention (DLP)
+    -  Tools that scan outgoing traffic and block sensitive data
   - Agent-based
+    - Security software installed directly onto each employee's laptop to enforce filtering
   - Centralized proxy
+    -  A central server that sits between users and the internet, filtering web traffic, hiding internal IPs, and caching sites.
 ### Endpoint security
   - Endpoint detection and response (EDR)
+    - Advanced endpoint software that continuously records system behavior to detect, investigate, and isolate threats on a single device.
   - Extended detection and response (XDR)
+    - Connects telemetry from endpoints, networks, email, and cloud apps into one unified platform to spot multi-stage attacks.
   - Antivirus
+    - scans files against a database of known malware signatures and behavior patterns.
 ### Network access control
   - Captive portals
+    - A web login page that intercepts new Wi-Fi users
   - 802.1X
+    - digital certificate required to access internet
   - Endpoint posture/compliance
+    Checking a devices security health before allowing on the network
 ### Repositories
   - Secrets scanning
+    - Automated tools that scan code repositories (like GitHub) to catch accidentally uploaded passwords, API keys, or tokens.
 ### Application security
   - Input validation
+    - Checking and sanitizing everything a user types 
   - Secure cookies
+    - Secure and HttpOnly ; only travel over HTTPS and cannot be stolen by malicious JavaScript
   - Static code analysis
+    - Scanning an application's raw source code for bugs and security flaws before the program is ever compiled or run.
   - Code signing
+    - Using a digital certificate to cryptographically sign software so users know who built it and that nobody tampered with it.
 ### Email security
   - Domain-based Message Authentication, Reporting, and Conformance (DMARC)
   - Sender Policy Framework (SPF)
